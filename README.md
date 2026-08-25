@@ -167,13 +167,13 @@ INSERT INTO department (dept_id, dept_name) VALUES
 INSERT INTO student
 (roll_no, name, email, aadhar_no, dept_id)
 VALUES
-(101, 'Laksh Kapse', 'laksh@example.com',
+(101, 'Mehara Raut', 'mehara@example.com',
  '123456789012', 1),
 
-(102, 'Varun Gharote', 'varuniversel@example.com',
+(102, 'Bhumin Nashine', 'bhumi01@example.com',
  '234567890123', 2),
 
-(103, 'Deep Kuswha', 'deep@example.com',
+(103, 'Samruddhi Gore', 'samruddhi@example.com',
  '345678901234', 1);
 
 
